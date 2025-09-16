@@ -1,0 +1,5 @@
+{
+  "name": "[Demo]AI기반 과제개선 서비스",
+  "description": "An application that takes a business requirement and uses AI to generate a detailed innovation and improvement solution, including pain point analysis, implementation methods, required technologies, and expected effects.",
+  "requestFramePermissions": []
+}
